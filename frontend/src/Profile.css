@@ -1,0 +1,29 @@
+.profile-workspace { padding-bottom: 4rem; }
+.profile-hero { align-items: center; }
+.profile-progress { width: 132px; height: 132px; flex: 0 0 auto; border: 1px solid rgba(255,255,255,.65); border-radius: 50%; display: grid; align-content: center; justify-items: center; color: #fff; }
+.profile-progress strong { font: 700 2rem/1.1 Georgia,serif; }
+.profile-progress span { font-size: .82rem; }
+.profile-panel { padding: clamp(1rem, 3vw, 1.6rem); border-radius: 18px; margin: 1.2rem 0; }
+.profile-section-title { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.profile-section-title h2 { margin: .2rem 0 0; }
+.profile-section-title > strong { color: var(--muted,#667266); font-size: .9rem; }
+.profile-progress-track { height: 9px; border-radius: 100px; overflow: hidden; background: #e8eee5; margin: 1rem 0; }
+.profile-progress-track span { display: block; height: 100%; border-radius: inherit; background: #3c8050; transition: width .2s ease; }
+.completion-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
+.completion-list li { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; color: var(--muted,#667266); }
+.completion-list li > span { width: 1.25rem; color: #9a7115; font-weight: 800; }
+.completion-list .completion-done { color: #316c40; }
+.completion-list .completion-done > span { color: #316c40; }
+.completion-list .text-button { margin-left: .3rem; }
+.profile-helper { color: var(--muted,#667266); font-size: .88rem; line-height: 1.5; }
+.profile-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .1rem 1.2rem; align-items: start; }
+.profile-form { display: grid; gap: .9rem; }
+.profile-form label,.profile-photo-form label { display: grid; gap: .4rem; font-weight: 650; }
+.profile-form input,.profile-photo-form input[type=file] { width: 100%; box-sizing: border-box; min-height: 2.65rem; border: 1px solid var(--line,#d7ddd3); border-radius: 10px; padding: .65rem .75rem; font: inherit; background: #fff; }
+.profile-form small { color: var(--muted,#667266); font-weight: 400; }
+.profile-photo-row { display: flex; align-items: center; gap: 1rem; margin: .5rem 0 1rem; }
+.profile-photo-row p { color: var(--muted,#667266); line-height: 1.5; }
+.profile-photo-frame { width: 96px; height: 96px; overflow: hidden; border-radius: 50%; background: #eef3eb; display: grid; place-items: center; flex: 0 0 auto; color: #35613d; font-size: 2rem; font-weight: 700; }
+.profile-photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+.profile-photo-form { display: grid; gap: .65rem; }
+@media (max-width: 760px) { .profile-grid { grid-template-columns: 1fr; gap: 0; } .profile-hero { align-items: start; } .profile-progress { width: 95px; height: 95px; } }

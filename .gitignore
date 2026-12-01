@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+
+# Flask and local state
+instance/
+.webassets-cache/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# One-shot diagnostic may expose provider error details
+/gemini_diagnostic.py
+
+# Node.js / Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+.npm/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test / coverage / type-check caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local database and uploaded development files
+*.sqlite
+*.sqlite3
+uploads/
+
+# User-uploaded media
+/uploads/
